@@ -9,3 +9,9 @@ Bijoux, personnages, architecture et petites choses, modélisés sous Blender.
 Site : https://tatiana-pct.github.io/studio_lvl_up/
 
 Instagram : @studio_lvl_up
+
+## Contact
+
+Instagram : @studio_lvl_up, en message direct.
+
+E-mail : à venir.
