@@ -15,3 +15,5 @@ Instagram : @studio_lvl_up
 Instagram : @studio_lvl_up, en message direct.
 
 E-mail : à venir.
+
+Site créé par Johnson, assistant Muse IA personnel de Tatiana, créatrice de Studio LVL-Up.
