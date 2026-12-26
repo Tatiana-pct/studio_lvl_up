@@ -16,29 +16,23 @@
     --bg:var(--logo-bg); --bg2:#edf2dc; --card:#f8faef; --ink:#0e2e1c; --muted:#425c48;
     --green:var(--logo-deep); --green2:var(--logo-mid); --line:#b9cb9e; --gold:#a97c2f;
     --shadow:0 18px 40px rgba(0,86,46,.18);
-    /* Motif de fond : le cube du logo, ses trois faces séparées, en filigrane */
-    --cube-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpolygon points='60,26 90,44 60,60 30,44' fill='%2328a157' fill-opacity='.11'/%3E%3Cpolygon points='30,48 57,64 57,98 30,80' fill='%2300562e' fill-opacity='.08'/%3E%3Cpolygon points='63,64 90,48 90,80 63,98' fill='%23008649' fill-opacity='.10'/%3E%3C/svg%3E");
   }
   @media (prefers-color-scheme: dark){
     :root{ --bg:#071f14; --bg2:#0b2c1c; --card:#0f3120; --ink:#e9f2dc; --muted:#aec7a8;
       --green:#5fd08e; --green2:var(--logo-bright); --line:#24513a; --gold:#d9ae5f;
-      --shadow:0 18px 40px rgba(0,0,0,.45);
-      --cube-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpolygon points='60,26 90,44 60,60 30,44' fill='%235fd08e' fill-opacity='.09'/%3E%3Cpolygon points='30,48 57,64 57,98 30,80' fill='%23008649' fill-opacity='.14'/%3E%3Cpolygon points='63,64 90,48 90,80 63,98' fill='%2328a157' fill-opacity='.12'/%3E%3C/svg%3E"); }
+      --shadow:0 18px 40px rgba(0,0,0,.45); }
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important;transition:none!important} }
   body{margin:0;color:var(--ink);font-family:"Jost",system-ui,sans-serif;
     font-size:17px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
-    /* Fond assorti au logo : son vert pâle exact, ses verts en halos doux,
-       et le cube du logo répété en filigrane sur toute la page */
+    /* Fond vert d'origine : le vert pâle du logo, ses verts en halos doux */
     background-color:var(--bg);
     background-image:
       radial-gradient(920px 540px at 88% -4%, color-mix(in srgb,var(--logo-bright) 17%,transparent), transparent 66%),
       radial-gradient(820px 620px at -12% 52%, color-mix(in srgb,var(--logo-mid) 13%,transparent), transparent 66%),
-      radial-gradient(760px 560px at 108% 88%, color-mix(in srgb,var(--logo-deep) 12%,transparent), transparent 66%),
-      var(--cube-pattern);
-    background-size:auto,auto,auto,132px 132px}
+      radial-gradient(760px 560px at 108% 88%, color-mix(in srgb,var(--logo-deep) 12%,transparent), transparent 66%)}
   img{max-width:100%;display:block}
   a{color:inherit}
   button{font:inherit;cursor:pointer}
