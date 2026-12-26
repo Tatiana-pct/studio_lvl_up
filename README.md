@@ -1,0 +1,11 @@
+# studio_lvl_up
+
+Site de studio_lvl_up création 3D.
+
+Tout commence par une idée. Elle prend forme en 3D.
+
+Bijoux, personnages, architecture et petites choses, modélisés sous Blender.
+
+Site : https://tatiana-pct.github.io/studio_lvl_up/
+
+Instagram : @studio_lvl_up
