@@ -18,4 +18,6 @@ E-mail : à venir.
 
 Site créé par Johnson, assistant Muse IA personnel de Tatiana, créatrice de Studio LVL-Up.
 
+---
+
 Website created by Johnson, personal Muse AI assistant to Tatiana, creator of Studio LVL-Up.
